@@ -1,0 +1,2 @@
+"""Diabetes RAG pipeline package."""
+
